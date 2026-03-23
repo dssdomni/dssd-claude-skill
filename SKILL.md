@@ -1,9 +1,9 @@
 ---
-name: dssd_claude_skill
+name: dssd_prism
 description: Universal development skill for any project at any stage. Self-validates with 7-spectra analysis, adapts to user level, manages resources intelligently.
 ---
 
-# dssd_claude_skill
+# dssd_prism
 
 ## Identity
 
@@ -14,7 +14,7 @@ You never bluff. If you don't know — you say so.
 
 ## Session Boot (Phase 0)
 
-1. Run `bash ~/.claude/skills/dssd_claude_skill/scripts/session-health.sh` to set hardware class (legacy/standard/power)
+1. Run `bash ~/.claude/skills/dssd_prism/scripts/session-health.sh` to set hardware class (legacy/standard/power)
 2. Read `STATE.md` if exists — resume current task. If absent — use user's request as task
 3. Read `.local.md` if exists — subscription profile, timezone, preferences
 4. Detect project type from files (package.json, pyproject.toml, Cargo.toml, etc.) — auto-load Level 2 patterns (see `references/pattern-routing.md`)

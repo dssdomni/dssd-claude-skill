@@ -1,4 +1,4 @@
-# dssd_claude_skill
+# dssd_prism
 
 Universal development skill for Claude Code. Self-validates with 7-spectra analysis (dssd_prism), adapts to user level, manages context intelligently.
 
@@ -19,13 +19,13 @@ Universal development skill for Claude Code. Self-validates with 7-spectra analy
 claude skill install github:dssdomni/dssd-claude-skill
 
 # Or manually
-git clone https://github.com/dssdomni/dssd-claude-skill.git ~/.claude/skills/dssd_claude_skill
+git clone https://github.com/dssdomni/dssd-claude-skill.git ~/.claude/skills/dssd_prism
 ```
 
 ## Structure
 
 ```
-dssd_claude_skill/
+dssd_prism/
 ├── SKILL.md                          # Main skill file (loaded by Claude Code)
 ├── README.md                         # This file
 ├── references/                       # 17 reference files (loaded on demand)
@@ -89,7 +89,7 @@ Calibrated on real session data: plan 38м vs actual 31м (1.2× — acceptable)
 
 ## Configuration
 
-Create `~/.claude/dssd_claude_skill.local.md`:
+Create `~/.claude/dssd_prism.local.md`:
 
 ```yaml
 ---
